@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Vittal 👋
 
-<!--
-**vittal-16/vittal-16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Student at M S Ramaiah Institute of Technology, Bangalore.**
+I build practical software and I'm exploring AI. I learn best by making things.
 
-Here are some ideas to get you started:
+## 🚀 Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [CampusBase](https://github.com/vittal-16/campusbase)
+A student marketplace for MSRIT with college-email login, real-time chat and an AI chatbot.
+[Live demo](https://campusbase-xi.vercel.app)
+
+### Zinc-Air Catalyst Discovery *(in progress)*
+A data-driven study of eco-friendly catalysts for rechargeable zinc-air batteries, starting with a literature dataset.
+
+### AI Electricity Intelligence *(planned prototype)*
+Software for electricity forecasting with explainable, tariff-aware recommendations.
+
+## 🛠️ Tech I use
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+## 🌱 Currently learning
+
+AI agents and applying machine learning to real engineering problems.
