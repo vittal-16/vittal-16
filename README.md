@@ -12,7 +12,7 @@ A student marketplace for MSRIT with college-email login, real-time chat and an 
 ### AI Electricity Intelligence *(planned prototype)*
 Software for electricity forecasting with explainable, tariff-aware recommendations.
 
-### [SmartRide].(https://github.com/vittal-16/SmartRide)
+### [SmartRide](https://github.com/vittal-16/SmartRide)
 A ride-sharing app that matches people heading the same way at the same time, books one vehicle and splits the fare, so nobody has to awkwardly ask a stranger.
 
 ## 🛠️ Tech I use
