@@ -12,6 +12,9 @@ A student marketplace for MSRIT with college-email login, real-time chat and an 
 ### AI Electricity Intelligence *(planned prototype)*
 Software for electricity forecasting with explainable, tariff-aware recommendations.
 
+### SmartRide *(in progress)*
+A ride-sharing app that matches people heading the same way at the same time, books one vehicle and splits the fare, so nobody has to awkwardly ask a stranger.
+
 ## 🛠️ Tech I use
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
