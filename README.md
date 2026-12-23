@@ -9,9 +9,6 @@ I build practical software and I'm exploring AI. I learn best by making things.
 A student marketplace for MSRIT with college-email login, real-time chat and an AI chatbot.
 [Live demo](https://campusbase-xi.vercel.app)
 
-### Zinc-Air Catalyst Discovery *(in progress)*
-A data-driven study of eco-friendly catalysts for rechargeable zinc-air batteries, starting with a literature dataset.
-
 ### AI Electricity Intelligence *(planned prototype)*
 Software for electricity forecasting with explainable, tariff-aware recommendations.
 
