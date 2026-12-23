@@ -15,6 +15,10 @@ Software for electricity forecasting with explainable, tariff-aware recommendati
 ### [SmartRide](https://github.com/vittal-16/SmartRide)
 A ride-sharing app that matches people heading the same way at the same time, books one vehicle and splits the fare, so nobody has to awkwardly ask a stranger.
 
+### [Multi-AI](https://github.com/vittal-16/multi-ai) *(prototype)*
+One app for several AI models, with usage tracking per model. Currently supports Gemini and Groq, with more planned.
+[Live demo](https://multi-ai-flame.vercel.app)
+
 ## 🛠️ Tech I use
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
